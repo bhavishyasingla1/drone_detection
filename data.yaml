@@ -1,7 +1,9 @@
+# Download the data from https://www.kaggle.com/datasets/muki2003/yolo-drone-detection-dataset
+# and unzip it into a folder called drone_dataset next to this file.
+path: drone_dataset
+train: train
+val: valid
+
+nc: 1
 names:
   - drone
-nc: 1
-#download the data from https://www.kaggle.com/datasets/muki2003/yolo-drone-detection-dataset
-path: C:/Users/bhavi/Downloads/drone_dataset/  
-train: C:/Users/bhavi/Downloads/drone_dataset/train 
-val: C:/Users/bhavi/Downloads/drone_dataset/valid

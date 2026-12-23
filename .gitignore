@@ -1,0 +1,32 @@
+# Secrets and local settings: never commit these
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+*serviceAccount*.json
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training data and results
+drone_dataset/
+runs/
+result.mp4
+output.mp4
